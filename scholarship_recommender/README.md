@@ -152,7 +152,4 @@ Files to see the logic:
 
 ---
 
-## 9) Credits
 
-- Built by: Rahul K U (4SF23CS163), Nandan V Poojary (4SF23CS126), Rohit L (4SF23CS171), Likhith Gowda (4SF23CS092)
-- Guide: Dr. Shreema B Shetty, Dept. of CSE, SCEM
